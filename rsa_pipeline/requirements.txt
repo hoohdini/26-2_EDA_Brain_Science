@@ -1,0 +1,13 @@
+# 1단계(fMRI → beta)에 필요
+nilearn>=0.10
+nibabel>=5.0
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.1
+scipy>=1.9
+
+# 2단계(모델 특징 → RSA)에 추가로 필요 (다음 단계에서 사용)
+# torch>=2.0
+# torchvision>=0.15
+# timm>=0.9
+# matplotlib>=3.6

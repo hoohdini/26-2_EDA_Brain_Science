@@ -1,0 +1,21 @@
+# 파이썬
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 대용량 데이터 (레포에 포함 안 함)
+*.nii
+*.nii.gz
+*.npy
+outputs/*.npy
+
+# fMRI/자극 원본 데이터 (OpenNeuro에서 별도 다운로드)
+stimuli/
+stimuli_aircraft2_*/
+a1_samples/
+ds005226*/
+*.jpg
+
+# OS
+.DS_Store
