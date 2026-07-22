@@ -102,7 +102,7 @@ def run_probe(X, y, occ):
     def new_clf():
         return make_pipeline(
             StandardScaler(),
-            PCA(n_components=min(PCA_DIM, (occ == 10).sum() - 1)),
+            PCA(n_components=min(PCA_DIM, (occ == 10).sum() - 1), svd_solver='full'),
             LogisticRegression(C=LOGREG_C, max_iter=3000),
         )
 
@@ -169,7 +169,7 @@ def main():
             n_pca = min(30, int(mask.sum() * 0.8) - 1)
             clf = make_pipeline(
                 StandardScaler(),
-                PCA(n_components=n_pca),
+                PCA(n_components=n_pca, svd_solver='full'),
                 LogisticRegression(C=LOGREG_C, max_iter=3000))
             cv = StratifiedKFold(5, shuffle=True, random_state=0)
             pred = cross_val_predict(clf, Xs, ys, cv=cv)
