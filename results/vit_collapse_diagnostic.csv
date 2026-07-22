@@ -1,0 +1,7 @@
+model,occlusion,within_cv,cross_probe,pred_fracA
+ResNet50,70,0.94,0.66,0.1
+ResNet50,90,0.98,0.6,0.1
+ViT,70,0.74,0.44,1.0
+ViT,90,1.0,0.46,1.0
+CORnet-S,70,0.98,0.84,0.28
+CORnet-S,90,0.98,0.54,0.0
